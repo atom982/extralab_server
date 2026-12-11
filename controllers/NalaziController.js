@@ -142,7 +142,7 @@ nalazController.Mail = function(req, res) {
                       secure: true,
                       auth: {
                         user: "extralab.nalazi@gmail.com",
-                        pass: "avhxcbmrcxkadxrl"
+                        pass: "gzugsxrflvzwhtta"
                       },
                       tls: {
                         rejectUnauthorized: false
